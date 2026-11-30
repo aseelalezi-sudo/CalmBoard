@@ -18,7 +18,7 @@
     "test": "tsx --conditions source --test src/**/*.test.ts && pnpm run typecheck"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
+    "@types/node": "22.20.7",
     "tsx": "^4.23.15",
     "typescript": "5.9.3"
   }
